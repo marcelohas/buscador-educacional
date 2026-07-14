@@ -1,0 +1,3 @@
+export async function loadSynonyms(){const response=await fetch('data/synonyms-pt-en-es.json');if(!response.ok)throw new Error('Não foi possível carregar o dicionário.');return response.json()}
+const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+export function expandTerms(topic,dictionary,languages=['pt','en','es']){const found={pt:[topic],en:[],es:[]};for(const[key,translations]of Object.entries(dictionary)){if(plain(topic).includes(plain(key))||plain(key).includes(plain(topic)))for(const lang of languages)found[lang]=[...new Set([...(found[lang]||[]),...(translations[lang]||[])])]}return found}

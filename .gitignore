@@ -1,0 +1,5 @@
+.agents/
+baseGPT/
+.DS_Store
+Thumbs.db
+*.log
