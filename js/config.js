@@ -1,0 +1,1 @@
+export const CONFIG={appName:'EvidênciaEdu',defaultResultsPerSource:25,maxResultsPerSource:100,requestTimeoutMs:15000,openAlexContactEmail:'',gptUrl:'https://chatgpt.com/g/g-6a567861045081918540646bbe114094-evidenciaedu-analisador-pedagogico',enableOpenAlex:true,enableEric:true,enableCrossref:true,enableEuropePmc:true};

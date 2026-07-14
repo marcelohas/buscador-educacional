@@ -1,0 +1,20 @@
+[
+  {"type":"Metanálise","terms":["meta-analysis","meta analysis","metanálise","metaanálisis"],"confidence":"alta"},
+  {"type":"Revisão sistemática","terms":["systematic review","revisão sistemática","revisión sistemática"],"confidence":"alta"},
+  {"type":"Revisão de escopo","terms":["scoping review","revisão de escopo","revisión de alcance"],"confidence":"alta"},
+  {"type":"Ensaio randomizado","terms":["randomized controlled trial","randomised controlled trial","ensaio randomizado","ensayo aleatorizado"],"confidence":"alta"},
+  {"type":"Estudo quase-experimental","terms":["quasi-experimental","quasi experimental","quase-experimental","cuasiexperimental"],"confidence":"alta"},
+  {"type":"Estudo experimental","terms":["experimental study","estudo experimental","estudio experimental"],"confidence":"média"},
+  {"type":"Estudo longitudinal","terms":["longitudinal study","estudo longitudinal","estudio longitudinal"],"confidence":"alta"},
+  {"type":"Estudo de coorte","terms":["cohort study","estudo de coorte","estudio de cohorte"],"confidence":"alta"},
+  {"type":"Estudo transversal","terms":["cross-sectional","estudo transversal","estudio transversal"],"confidence":"alta"},
+  {"type":"Estudo de métodos mistos","terms":["mixed methods","métodos mistos","métodos mixtos"],"confidence":"alta"},
+  {"type":"Estudo qualitativo","terms":["qualitative study","qualitative research","estudo qualitativo","estudio cualitativo"],"confidence":"alta"},
+  {"type":"Estudo de caso","terms":["case study","estudo de caso","estudio de caso"],"confidence":"alta"},
+  {"type":"Pesquisa-ação","terms":["action research","pesquisa-ação","investigación-acción"],"confidence":"alta"},
+  {"type":"Revisão narrativa","terms":["narrative review","revisão narrativa","revisión narrativa"],"confidence":"alta"},
+  {"type":"Estudo teórico","terms":["theoretical study","estudo teórico","estudio teórico"],"confidence":"média"},
+  {"type":"Relato de experiência","terms":["experience report","relato de experiência","informe de experiencia"],"confidence":"média"},
+  {"type":"Editorial ou opinião","terms":["editorial","opinion piece","artigo de opinião"],"confidence":"alta"},
+  {"type":"Tese ou dissertação","terms":["doctoral thesis","master's thesis","tese","dissertação"],"confidence":"alta"}
+]

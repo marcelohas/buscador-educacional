@@ -1,0 +1,15 @@
+EVIDÊNCIAEDU — COMO ABRIR
+
+Não abra index.html ou pesquisa.html diretamente.
+O navegador bloqueia os módulos JavaScript quando a página usa file://.
+
+No Windows:
+
+1. Dê dois cliques em iniciar-evidenciaedu.bat.
+2. Aguarde o navegador abrir.
+3. Use o endereço http://127.0.0.1:8000.
+4. Mantenha a janela do servidor aberta durante o uso.
+
+Quando o sistema estiver publicado no GitHub Pages, este iniciador não será necessário.
+
+O iniciador usa o Node.js que já está instalado neste computador.
